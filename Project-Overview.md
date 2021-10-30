@@ -37,4 +37,4 @@ We will be using Buildroot.
 * Vishnu Dodballapur: Socket code, image display, command parser
 
 # Schedule Page
-[Link to schedule](https://github.com/cu-ecen-aeld/final-project-vido2373/wiki/Final-Project-Assignment-Schedule-Page-Tempate)
+[Link to schedule](https://github.com/cu-ecen-aeld/final-project-vido2373/wiki/Final-Project-Assignment-Schedule-Page)
