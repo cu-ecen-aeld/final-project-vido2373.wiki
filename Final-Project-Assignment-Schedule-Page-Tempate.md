@@ -1,4 +1,4 @@
-#Status Icons
+# Status Icons
 
 Please use these status icons for the status column:
 
