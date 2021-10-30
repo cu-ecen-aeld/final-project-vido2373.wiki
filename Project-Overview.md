@@ -1,7 +1,7 @@
 # Overview
 The goal of our project is to implement a client-server based model for transferring image data between Raspberry-Pi boards. Our goal to implement a device driver for a Logitech C270 camera to capture an image taking commands from a command parser and apply a compression algorithm on the image data before transferring over the socket server. The motivation for this project is to learn about interfacing with peripheral drivers using Buildroot.
 ## Block Diagram
-
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-vido2373/blob/master/Project%20overview%20image.png)
 
 # Target Build System
 We will be using Buildroot.
