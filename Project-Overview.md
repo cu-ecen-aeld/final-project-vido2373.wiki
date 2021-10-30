@@ -19,7 +19,8 @@ We will be using Buildroot.
 * Build scripts for Buildroot
 
 # New Content
-* Camera driver
+* Camera Driver
+* LCD Driver
 * Command Parser (UART driver)
 * Client-Server between Raspberry Pi boards
 
