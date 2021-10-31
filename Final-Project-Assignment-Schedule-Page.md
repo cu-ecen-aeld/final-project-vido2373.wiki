@@ -2,7 +2,7 @@
 | Target Milestone | Status | Owner | Issue Link |
 | ---------------- | ------ | ----- | ---------- |
 | Sprint 1 | ❌ | Mukta Darekar | ---- |
-| Sprint 1 | ❌ | Vishnu Dodballapur | ---- |
+| Sprint 1 | ❌ | Vishnu Dodballapur | [Buildroot Bringup](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/1) |
 
 # Status Icons
 
