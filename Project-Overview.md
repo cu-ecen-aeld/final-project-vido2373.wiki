@@ -30,6 +30,9 @@ We will be using Buildroot.
 * Camera driver code from Mukta Darekar's RTES project
 
 # Source Code Organization
+* [Server Repo](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar)
+* [Client Repo](https://github.com/cu-ecen-aeld/final-project-vido2373)
+* [Shared Code](https://github.com/vido2373/aesd-final-project-support)
 
 # Group Overview
 ## Team project members:
