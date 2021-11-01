@@ -37,7 +37,7 @@ We will be using Buildroot as a target build system for both Server and Client.
 # Source Code Organization
 * [Buildroot Repository for Server](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar.git) - Target build system related files for Socket Server
 * [Buildroot Repository for Client](https://github.com/cu-ecen-aeld/final-project-vido2373.git) - Target build system related files for Socket Client
-* [Shared Repository](https://github.com/vido2373/aesd-final-project-support.git) - support files for both Server and Client
+* [Shared Repository](https://github.com/cu-ecen-aeld/final-project-support-vishnu-mukta) - support files for both Server and Client
 
 # Group Overview
 ### Team project members:
