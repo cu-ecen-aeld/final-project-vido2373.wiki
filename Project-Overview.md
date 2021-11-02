@@ -18,7 +18,7 @@ We will be using Buildroot as a target build system for Client and Yocto as a ta
 * LCD Screen (TBD)
 
 # Open Source Projects Used
-* [Raspberry Pi Camera Driver](https://www.raspberrypi.com/documentation/computers/os.html)
+* [Raspberry Pi Camera Driver](https://github.com/cu-ecen-aeld/final-project-abbottwhitley/wiki)
   * [For further reference](https://github.com/ccrisan/motionPie)
 
 # Previously Discussed Content
