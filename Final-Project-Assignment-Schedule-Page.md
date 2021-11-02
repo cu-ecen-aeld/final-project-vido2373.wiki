@@ -1,7 +1,7 @@
 # Project Backlog
 | Target Milestone | Status | Owner | Issue Link |
 | ---------------- | ------ | ----- | ---------- |
-| Sprint 1 | ❌ | Mukta Darekar | [Buildroot Bringup for Socket Server](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar/issues/1) |
+| Sprint 1 | ❌ | Mukta Darekar | [Yocto Bringup for Socket Server](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar/issues/1) |
 | Sprint 1 | ❌ | Vishnu Dodballapur | [Buildroot Bringup for Socket Client](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/1) |
 
 # Status Icons
