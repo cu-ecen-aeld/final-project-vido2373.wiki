@@ -5,7 +5,7 @@
 | Sprint 1 | ✔️  | Vishnu Dodballapur | [Buildroot Bringup for Socket Client](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/1) |
 | Sprint 2 | ❌ | Mukta Darekar | [Camera Interfacing](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar/issues/3) |
 | Sprint 2 | ❌ | Mukta Darekar | [Image capture and save](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar/issues/3) |
-| Sprint 1 | ❌ | Vishnu Dodballapur | [LCD Screen Interfacing](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/2) |
+| Sprint 2 | ❌ | Vishnu Dodballapur | [LCD Screen Interfacing](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/2) |
 
 # Status Icons
 
