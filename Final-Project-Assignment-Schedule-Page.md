@@ -6,7 +6,10 @@
 | Sprint 2 | ✔️  | Mukta Darekar | [Camera Interfacing](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar/issues/3) |
 | Sprint 2 | ✔️  | Mukta Darekar | [Image capture and save](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar/issues/3) |
 | Sprint 2 | ✔️  | Mukta Darekar | [SSH and Wifi enabled](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar/issues/5) |
-| Sprint 2 | ❌ | Vishnu Dodballapur | [LCD Screen Interfacing](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/2) |
+| Sprint 2 | ✔️  | Vishnu Dodballapur | [SPI Interfacing](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/2) |
+| Sprint 2 | ✔️  | Vishnu Dodballapur | [LCD Screen Bringup](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/3) |
+| Sprint 3 | ❌ | Mukta Darekar | |
+| Sprint 3 | ❌ | Vishnu Dodballapur | [Client Bringup](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/4) |
 
 # Status Icons
 
