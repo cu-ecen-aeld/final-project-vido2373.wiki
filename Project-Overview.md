@@ -13,9 +13,8 @@ We will be using Buildroot as a target build system for Client and Yocto as a ta
 
 # Hardware Platform
 * Raspberry Pi 3b
-* Jetson nano
 * Logitech Camera C270
-* LCD Screen (TBD)
+* LCD Screen (ILI9341 TFT LCD Screen)
 
 # Open Source Projects Used
 * [Raspberry Pi Camera Driver](https://github.com/cu-ecen-aeld/final-project-abbottwhitley/wiki)
@@ -29,7 +28,6 @@ We will be using Buildroot as a target build system for Client and Yocto as a ta
 # New Content
 * Camera Driver
 * LCD Driver
-* Command Parser (UART driver)
 * Client-Server between Raspberry Pi and Jetson nano boards
 
 # Shared Content
@@ -44,10 +42,13 @@ We will be using Buildroot as a target build system for Client and Yocto as a ta
 ### Team project members:
 * Mukta Darekar: 
   * Implementation of Yocto for socket server and Client-Server Communication
-  * Camera driver, compression algorithm
+  * Camera driver, compression algorithm, Socket Server code
 * Vishnu Dodballapur: 
   * Implementation of Buildroot for socket client and Client-Server Communication
-  * Socket code, image display, command parser
+  * Socket Client code, LCD Driver, image display
+
+# Future Work
+* Add handshake to transfer .jpg image from server to client over socket connection
 
 # Schedule Page
 [Link to schedule](https://github.com/cu-ecen-aeld/final-project-vido2373/wiki/Final-Project-Assignment-Schedule-Page)
