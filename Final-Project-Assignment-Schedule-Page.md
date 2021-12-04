@@ -13,7 +13,7 @@
 | Sprint 3 | ✔️  | Vishnu Dodballapur | [Client Bringup](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/4) |
 | Sprint 3 | ✔️  | Vishnu Dodballapur | [Display Image on LCD](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/5) |
 | Sprint 4 | ✔️  | Vishnu Dodballapur | [Display Image Received over Socket on LCD](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/7) |
-| Sprint 4 | ➕  | Vishnu Dodballapur | [Set up Program Flow](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/6) |
+| Sprint 4 | ✔️  | Vishnu Dodballapur | [Set up Program Flow](https://github.com/cu-ecen-aeld/final-project-vido2373/issues/6) |
 | Sprint 4 | ✔️  | Mukta Darekar | [Get capture, get bytes, send image commands working properly with desired operation on both server and client side](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar/issues/8) |
 
 # Status Icons
