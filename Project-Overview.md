@@ -8,6 +8,9 @@ The goal of our project is to implement a client-server based model for transfer
 ## Block Diagram
 ![Block Diagram](https://github.com/cu-ecen-aeld/final-project-vido2373/blob/master/Project%20overview%20image.png)
 
+## System Operational Flow
+![system socket communication flow](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar/blob/master/system%20flow.png)
+
 # Target Build System
 We will be using Buildroot as a target build system for Client and Yocto as a target build system for server.
 
