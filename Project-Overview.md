@@ -51,8 +51,8 @@ We will be using Buildroot as a target build system for Client and Yocto as a ta
 The server currently can capture either .pgm and .ppm images, along with .jpg images, but the client cannot convert a .jpg image into a .pgm or .ppm image to display on the LCD. Future work would be to add this functionality so that .jpg images can also be transferred and displayed.
 
 # Student Video Demos
-* Mukta Darekar's Demo Video
-* [Vishnu Dodballapur's Demo Video](https://github.com/cu-ecen-aeld/final-project-vido2373/wiki/Vishnu's-Final-Project-Video)
+* [Mukta Darekar's Demo Overview and Video](https://github.com/cu-ecen-aeld/final-project-MuktaDarekar/wiki/AESD-final-project-Demo)
+* [Vishnu Dodballapur's Demo Overview and Video](https://github.com/cu-ecen-aeld/final-project-vido2373/wiki/Vishnu's-Final-Project-Video)
 
 # Schedule Page
 [Link to schedule](https://github.com/cu-ecen-aeld/final-project-vido2373/wiki/Final-Project-Assignment-Schedule-Page)
